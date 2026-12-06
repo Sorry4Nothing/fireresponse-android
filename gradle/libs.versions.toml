@@ -11,7 +11,7 @@ coroutines = "1.11.0"
 lifecycle = "2.11.0"
 googleServices = "4.6.0"
 firebaseBom = "35.2.0"
-biometric = "1.1.0"
+biometric = "1.4.0"
 fragment = "1.9.1"
 androidsvg = "1.4"
 
